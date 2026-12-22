@@ -1,0 +1,1 @@
+{"name":"waskita-ai","version":"0.1.0","private":true,"type":"commonjs","scripts":{"start":"node server.js","test":"node --test"},"license":"MIT"}
