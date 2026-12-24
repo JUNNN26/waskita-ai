@@ -21,7 +21,7 @@ npm test
 
 Env: `NEBIUS_API_KEY` (wajib untuk mode nyata), `NEBIUS_BASE_URL`
 (default `https://api.tokenfactory.nebius.com/v1`), `NEBIUS_MODEL`
-(default `meta-llama/Llama-3.3-70B-Instruct`), `PORT`.
+(default `deepseek-ai/DeepSeek-V4.1-Flash-1017`), `PORT`.
 
 Keamanan: key hanya dari env server-side, tidak pernah ke browser/repo; rate limit
 10 req/menit/IP; batas input subject 200 / evidence 12000 karakter; timeout 60 detik;

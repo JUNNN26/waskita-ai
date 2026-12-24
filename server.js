@@ -1,6 +1,6 @@
 const http=require('http');
 const BASE=process.env.NEBIUS_BASE_URL||'https://api.tokenfactory.nebius.com/v1';
-const MODEL=process.env.NEBIUS_MODEL||'meta-llama/Llama-3.3-70B-Instruct';
+const MODEL=process.env.NEBIUS_MODEL||'deepseek-ai/DeepSeek-V4.1-Flash-1017';
 const hits=new Map();
 function json(res,code,obj){res.writeHead(code,{'Content-Type':'application/json'});res.end(JSON.stringify(obj));}
 function mockMemo(q){return {mode:'demo-mock',subject:q.subject,riskScore:42,summary:'Mode demo: memo contoh berbahasa Indonesia. Colok NEBIUS_API_KEY untuk analisis nyata via Nebius Token Factory.',risks:[{level:'sedang',item:'Kelengkapan dokumen legal belum terverifikasi',evidence:'Bukti yang diberikan pengguna belum mencakup akta/izin.'},{level:'rendah',item:'Sentimen publik netral',evidence:'Tidak ada sinyal negatif kuat pada bukti contoh.'}],checks:['Verifikasi legalitas & izin usaha','Cek daftar waspada OJK','Telusuri pemilik manfaat (UBO)','Konfirmasi laporan keuangan terakhir'],nextSteps:['Minta dokumen legal resmi','Wawancara referensi bisnis']};}
